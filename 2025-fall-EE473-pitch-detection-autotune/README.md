@@ -8,10 +8,16 @@ With Mert Karahan. My part: autocorrelation with center clipping, and the user i
 
 | File | What it is |
 |---|---|
+| [`__pycache__/`](__pycache__) |  |
 | [`app.py`](app.py) | Python source |
 | [`autotuner.py`](autotuner.py) | Python source |
 | [`dsp_algorithms.py`](dsp_algorithms.py) | Python source |
 | [`report.pdf`](report.pdf) | Final report |
+| [`requirements.txt`](requirements.txt) | Python packages |
 | [`slides.pdf`](slides.pdf) | Presentation slides |
+
+## Run
+
+Install the Python packages with `pip install -r requirements.txt`. Then start the web app with `streamlit run app.py` and upload a WAV file of a voice.
 
 Part of the portfolio at <https://efeolgun.github.io/>.

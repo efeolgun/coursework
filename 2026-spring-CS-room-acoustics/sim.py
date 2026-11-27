@@ -1,4 +1,4 @@
-import numpy as np, soundfile as sf
+import numpy as np
 from scipy.signal import fftconvolve
 import matplotlib.pyplot as plt
 rng=np.random.default_rng(0)

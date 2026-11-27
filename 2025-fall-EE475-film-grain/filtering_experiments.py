@@ -13,7 +13,6 @@ from skimage import io, img_as_float, color, util
 from scipy.ndimage import gaussian_filter, median_filter
 from numpy.fft import fft2, fftshift, ifft2, ifftshift
 from skimage.restoration import denoise_nl_means, estimate_sigma
-import matplotlib.pyplot as plt
 
 def var_residual(img):
     lp = gaussian_filter(img, sigma=3.0)

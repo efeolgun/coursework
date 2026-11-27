@@ -9,8 +9,10 @@ that says what the project is and what each file is.
 
 | Folder | When | Course | Project |
 |---|---|---|---|
-| [`2026-spring-CS-S8-dirgnn-cio`](2026-spring-CS-S8-dirgnn-cio) | Spring 2026 | S8 research project, CentraleSupélec | Directed GNNs for Cell Individual Offset tuning |
-| [`2026-spring-CS-ST7-llm-for-telecoms`](2026-spring-CS-ST7-llm-for-telecoms) | Spring 2026 | ST7 Smart Cities team project, CentraleSupélec | LLMs for Telecoms: forecasting antenna traffic |
+| [`2026-fall-EE573-pattern-recognition`](2026-fall-EE573-pattern-recognition) | Fall 2026 | EE 573 Pattern Recognition (graduate course) | Pattern recognition: PCA, Fisher discriminant, Gaussian mixtures and Parzen windows |
+| [`2026-fall-EE583-deepjscc`](2026-fall-EE583-deepjscc) | Fall 2026 | EE 583 Special Topics: Deep Learning (graduate course) | SNR-adaptive deep joint source-channel coding |
+| [`2026-spring-CS-S8-dirgnn-cio`](2026-spring-CS-S8-dirgnn-cio) | Spring 2026 | S8 research project (IoT track), CentraleSupélec | Directed GNNs for Cell Individual Offset tuning |
+| [`2026-spring-CS-ST7-llm-for-telecoms`](2026-spring-CS-ST7-llm-for-telecoms) | Spring 2026 | ST7 Smart Cities project, CentraleSupélec | LLMs for Telecoms: forecasting antenna traffic |
 | [`2026-spring-CS-room-acoustics`](2026-spring-CS-room-acoustics) | Spring 2026 | Audio Signal Processing | Measuring the acoustics of a reverberant room |
 | [`2025-fall-EE475-film-grain`](2025-fall-EE475-film-grain) | Fall 2025 | EE 475 Introduction to Image Processing | Film grain across eras: spectral analysis and restoration |
 | [`2025-fall-EE473-pitch-detection-autotune`](2025-fall-EE473-pitch-detection-autotune) | Fall 2025 | EE 473 Introduction to Digital Signal Processing | Music pitch detection and auto-tuning |
