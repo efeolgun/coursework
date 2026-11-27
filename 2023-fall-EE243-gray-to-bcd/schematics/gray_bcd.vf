@@ -1,0 +1,288 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : gray_bcd.vf
+// /___/   /\     Timestamp : 11/27/2023 21:46:00
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Design Name: gray_bcd
+//Device: artix7
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module dabble_adder_MUSER_gray_bcd(i0, 
+                                   i1, 
+                                   i2, 
+                                   i3, 
+                                   o0, 
+                                   o1, 
+                                   o2, 
+                                   o3);
+
+    input i0;
+    input i1;
+    input i2;
+    input i3;
+   output o0;
+   output o1;
+   output o2;
+   output o3;
+   
+   wire XLXN_1;
+   wire XLXN_4;
+   wire XLXN_5;
+   wire XLXN_6;
+   wire XLXN_7;
+   wire XLXN_8;
+   wire XLXN_9;
+   wire XLXN_10;
+   wire XLXN_11;
+   wire XLXN_12;
+   
+   OR2  XLXI_1 (.I0(XLXN_4), 
+               .I1(i3), 
+               .O(o3));
+   AND2  XLXI_2 (.I0(XLXN_1), 
+                .I1(i2), 
+                .O(XLXN_4));
+   OR2  XLXI_3 (.I0(i0), 
+               .I1(i1), 
+               .O(XLXN_1));
+   OR2  XLXI_4 (.I0(XLXN_5), 
+               .I1(XLXN_6), 
+               .O(o2));
+   AND2  XLXI_5 (.I0(i0), 
+                .I1(i3), 
+                .O(XLXN_6));
+   AND3B2  XLXI_6 (.I0(i0), 
+                  .I1(i1), 
+                  .I2(i2), 
+                  .O(XLXN_5));
+   OR3  XLXI_7 (.I0(XLXN_9), 
+               .I1(XLXN_8), 
+               .I2(XLXN_7), 
+               .O(o1));
+   AND2B1  XLXI_8 (.I0(i0), 
+                  .I1(i3), 
+                  .O(XLXN_7));
+   AND2  XLXI_10 (.I0(i0), 
+                 .I1(i1), 
+                 .O(XLXN_9));
+   OR3  XLXI_11 (.I0(XLXN_12), 
+                .I1(XLXN_11), 
+                .I2(XLXN_10), 
+                .O(o0));
+   AND3B1  XLXI_13 (.I0(i0), 
+                   .I1(i1), 
+                   .I2(i2), 
+                   .O(XLXN_12));
+   AND3B2  XLXI_14 (.I0(i3), 
+                   .I1(i2), 
+                   .I2(i0), 
+                   .O(XLXN_11));
+   AND2B1  XLXI_16 (.I0(i2), 
+                   .I1(i1), 
+                   .O(XLXN_8));
+   AND2B1  XLXI_18 (.I0(i0), 
+                   .I1(i3), 
+                   .O(XLXN_10));
+endmodule
+`timescale 1ns / 1ps
+
+module double_dabble_MUSER_gray_bcd(a, 
+                                    b, 
+                                    c, 
+                                    d, 
+                                    e, 
+                                    f, 
+                                    bcd00, 
+                                    bcd01, 
+                                    bcd02, 
+                                    bcd03, 
+                                    bcd10, 
+                                    bcd11, 
+                                    bcd12, 
+                                    bcd13);
+
+    input a;
+    input b;
+    input c;
+    input d;
+    input e;
+    input f;
+   output bcd00;
+   output bcd01;
+   output bcd02;
+   output bcd03;
+   output bcd10;
+   output bcd11;
+   output bcd12;
+   output bcd13;
+   
+   wire XLXN_3;
+   wire XLXN_4;
+   wire XLXN_5;
+   wire XLXN_8;
+   wire XLXN_9;
+   wire XLXN_47;
+   wire bcd13_DUMMY;
+   
+   assign bcd13 = bcd13_DUMMY;
+   dabble_adder_MUSER_gray_bcd  XLXI_1 (.i0(c), 
+                                       .i1(b), 
+                                       .i2(a), 
+                                       .i3(bcd13_DUMMY), 
+                                       .o0(XLXN_5), 
+                                       .o1(XLXN_4), 
+                                       .o2(XLXN_3), 
+                                       .o3(bcd12));
+   dabble_adder_MUSER_gray_bcd  XLXI_2 (.i0(d), 
+                                       .i1(XLXN_5), 
+                                       .i2(XLXN_4), 
+                                       .i3(XLXN_3), 
+                                       .o0(XLXN_47), 
+                                       .o1(XLXN_9), 
+                                       .o2(XLXN_8), 
+                                       .o3(bcd11));
+   dabble_adder_MUSER_gray_bcd  XLXI_3 (.i0(e), 
+                                       .i1(XLXN_47), 
+                                       .i2(XLXN_9), 
+                                       .i3(XLXN_8), 
+                                       .o0(bcd01), 
+                                       .o1(bcd02), 
+                                       .o2(bcd03), 
+                                       .o3(bcd10));
+   GND  XLXI_5 (.G(bcd13_DUMMY));
+   BUF  XLXI_6 (.I(f), 
+               .O(bcd00));
+endmodule
+`timescale 1ns / 1ps
+
+module gray_binary_MUSER_gray_bcd(gra0, 
+                                  gra1, 
+                                  gra2, 
+                                  gra3, 
+                                  gra4, 
+                                  gra5, 
+                                  bin0, 
+                                  bin1, 
+                                  bin2, 
+                                  bin3, 
+                                  bin4, 
+                                  bin5);
+
+    input gra0;
+    input gra1;
+    input gra2;
+    input gra3;
+    input gra4;
+    input gra5;
+   output bin0;
+   output bin1;
+   output bin2;
+   output bin3;
+   output bin4;
+   output bin5;
+   
+   wire bin1_DUMMY;
+   wire bin2_DUMMY;
+   wire bin3_DUMMY;
+   wire bin4_DUMMY;
+   
+   assign bin1 = bin1_DUMMY;
+   assign bin2 = bin2_DUMMY;
+   assign bin3 = bin3_DUMMY;
+   assign bin4 = bin4_DUMMY;
+   XOR2  XLXI_1 (.I0(gra4), 
+                .I1(gra5), 
+                .O(bin4_DUMMY));
+   XOR2  XLXI_2 (.I0(gra3), 
+                .I1(bin4_DUMMY), 
+                .O(bin3_DUMMY));
+   XOR2  XLXI_3 (.I0(gra2), 
+                .I1(bin3_DUMMY), 
+                .O(bin2_DUMMY));
+   XOR2  XLXI_4 (.I0(gra1), 
+                .I1(bin2_DUMMY), 
+                .O(bin1_DUMMY));
+   XOR2  XLXI_5 (.I0(gra0), 
+                .I1(bin1_DUMMY), 
+                .O(bin0));
+   BUF  XLXI_6 (.I(gra5), 
+               .O(bin5));
+endmodule
+`timescale 1ns / 1ps
+
+module gray_bcd(gra0, 
+                gra1, 
+                gra2, 
+                gra3, 
+                gra4, 
+                gra5, 
+                bcd00, 
+                bcd01, 
+                bcd02, 
+                bcd03, 
+                bcd10, 
+                bcd11, 
+                bcd12, 
+                bcd13);
+
+    input gra0;
+    input gra1;
+    input gra2;
+    input gra3;
+    input gra4;
+    input gra5;
+   output bcd00;
+   output bcd01;
+   output bcd02;
+   output bcd03;
+   output bcd10;
+   output bcd11;
+   output bcd12;
+   output bcd13;
+   
+   wire XLXN_1;
+   wire XLXN_2;
+   wire XLXN_3;
+   wire XLXN_4;
+   wire XLXN_5;
+   wire XLXN_6;
+   
+   gray_binary_MUSER_gray_bcd  XLXI_1 (.gra0(gra0), 
+                                      .gra1(gra1), 
+                                      .gra2(gra2), 
+                                      .gra3(gra3), 
+                                      .gra4(gra4), 
+                                      .gra5(gra5), 
+                                      .bin0(XLXN_6), 
+                                      .bin1(XLXN_5), 
+                                      .bin2(XLXN_4), 
+                                      .bin3(XLXN_3), 
+                                      .bin4(XLXN_2), 
+                                      .bin5(XLXN_1));
+   double_dabble_MUSER_gray_bcd  XLXI_2 (.a(XLXN_1), 
+                                        .b(XLXN_2), 
+                                        .c(XLXN_3), 
+                                        .d(XLXN_4), 
+                                        .e(XLXN_5), 
+                                        .f(XLXN_6), 
+                                        .bcd00(bcd00), 
+                                        .bcd01(bcd01), 
+                                        .bcd02(bcd02), 
+                                        .bcd03(bcd03), 
+                                        .bcd10(bcd10), 
+                                        .bcd11(bcd11), 
+                                        .bcd12(bcd12), 
+                                        .bcd13(bcd13));
+endmodule

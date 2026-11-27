@@ -1,0 +1,74 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : gray_binary.vf
+// /___/   /\     Timestamp : 11/27/2023 00:33:16
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Design Name: gray_binary
+//Device: artix7
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module gray_binary(gra0, 
+                   gra1, 
+                   gra2, 
+                   gra3, 
+                   gra4, 
+                   gra5, 
+                   bin0, 
+                   bin1, 
+                   bin2, 
+                   bin3, 
+                   bin4, 
+                   bin5);
+
+    input gra0;
+    input gra1;
+    input gra2;
+    input gra3;
+    input gra4;
+    input gra5;
+   output bin0;
+   output bin1;
+   output bin2;
+   output bin3;
+   output bin4;
+   output bin5;
+   
+   wire bin1_DUMMY;
+   wire bin2_DUMMY;
+   wire bin3_DUMMY;
+   wire bin4_DUMMY;
+   
+   assign bin1 = bin1_DUMMY;
+   assign bin2 = bin2_DUMMY;
+   assign bin3 = bin3_DUMMY;
+   assign bin4 = bin4_DUMMY;
+   XOR2  XLXI_1 (.I0(gra4), 
+                .I1(gra5), 
+                .O(bin4_DUMMY));
+   XOR2  XLXI_2 (.I0(gra3), 
+                .I1(bin4_DUMMY), 
+                .O(bin3_DUMMY));
+   XOR2  XLXI_3 (.I0(gra2), 
+                .I1(bin3_DUMMY), 
+                .O(bin2_DUMMY));
+   XOR2  XLXI_4 (.I0(gra1), 
+                .I1(bin2_DUMMY), 
+                .O(bin1_DUMMY));
+   XOR2  XLXI_5 (.I0(gra0), 
+                .I1(bin1_DUMMY), 
+                .O(bin0));
+   BUF  XLXI_6 (.I(gra5), 
+               .O(bin5));
+endmodule

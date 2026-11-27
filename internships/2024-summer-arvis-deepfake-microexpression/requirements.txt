@@ -1,0 +1,7 @@
+torch>=1.11
+torchvision>=0.12
+opencv-python>=4.8
+PyQt5>=5.15
+matplotlib>=3.7
+numpy
+pillow

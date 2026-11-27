@@ -1,0 +1,19 @@
+# Film grain across eras: spectral analysis and restoration
+
+EE 475 Introduction to Image Processing, Fall 2025, Boğaziçi University.
+
+Noise in a 1925 silent film, a 1963 film and a 1984 VHS-era film has different physics: impulse dirt and flicker, Gaussian grain, and tape hiss with chroma noise. The project measures the power spectral density of each and builds era-specific restoration pipelines with temporal filtering and color-space decomposition, because textbook spatial filters failed on real footage.
+
+Individual.
+
+| File | What it is |
+|---|---|
+| [`extract_frames.sh`](extract_frames.sh) | Extracts frames from the source films with ffmpeg |
+| [`figures/`](figures) | Figures |
+| [`filtering_experiments.py`](filtering_experiments.py) | Python source |
+| [`main.py`](main.py) | Python source |
+| [`noise_characterization.py`](noise_characterization.py) | Python source |
+| [`report.pdf`](report.pdf) | Final report |
+| [`slides.pdf`](slides.pdf) | Presentation slides |
+
+Part of the portfolio at <https://efeolgun.github.io/>.

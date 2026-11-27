@@ -1,0 +1,98 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : dabble_adder.vf
+// /___/   /\     Timestamp : 11/27/2023 16:35:08
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Design Name: dabble_adder
+//Device: artix7
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module dabble_adder(i0, 
+                    i1, 
+                    i2, 
+                    i3, 
+                    o0, 
+                    o1, 
+                    o2, 
+                    o3);
+
+    input i0;
+    input i1;
+    input i2;
+    input i3;
+   output o0;
+   output o1;
+   output o2;
+   output o3;
+   
+   wire XLXN_1;
+   wire XLXN_4;
+   wire XLXN_5;
+   wire XLXN_6;
+   wire XLXN_7;
+   wire XLXN_8;
+   wire XLXN_9;
+   wire XLXN_10;
+   wire XLXN_11;
+   wire XLXN_12;
+   
+   OR2  XLXI_1 (.I0(XLXN_4), 
+               .I1(i3), 
+               .O(o3));
+   AND2  XLXI_2 (.I0(XLXN_1), 
+                .I1(i2), 
+                .O(XLXN_4));
+   OR2  XLXI_3 (.I0(i0), 
+               .I1(i1), 
+               .O(XLXN_1));
+   OR2  XLXI_4 (.I0(XLXN_5), 
+               .I1(XLXN_6), 
+               .O(o2));
+   AND2  XLXI_5 (.I0(i0), 
+                .I1(i3), 
+                .O(XLXN_6));
+   AND3B2  XLXI_6 (.I0(i0), 
+                  .I1(i1), 
+                  .I2(i2), 
+                  .O(XLXN_5));
+   OR3  XLXI_7 (.I0(XLXN_9), 
+               .I1(XLXN_8), 
+               .I2(XLXN_7), 
+               .O(o1));
+   AND2B1  XLXI_8 (.I0(i0), 
+                  .I1(i3), 
+                  .O(XLXN_7));
+   AND2  XLXI_10 (.I0(i0), 
+                 .I1(i1), 
+                 .O(XLXN_9));
+   OR3  XLXI_11 (.I0(XLXN_12), 
+                .I1(XLXN_11), 
+                .I2(XLXN_10), 
+                .O(o0));
+   AND3B1  XLXI_13 (.I0(i0), 
+                   .I1(i1), 
+                   .I2(i2), 
+                   .O(XLXN_12));
+   AND3B2  XLXI_14 (.I0(i3), 
+                   .I1(i2), 
+                   .I2(i0), 
+                   .O(XLXN_11));
+   AND2B1  XLXI_16 (.I0(i2), 
+                   .I1(i1), 
+                   .O(XLXN_8));
+   AND2B1  XLXI_18 (.I0(i0), 
+                   .I1(i3), 
+                   .O(XLXN_10));
+endmodule
