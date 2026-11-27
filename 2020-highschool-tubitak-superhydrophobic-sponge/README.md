@@ -2,7 +2,7 @@
 
 TÜBİTAK 2204 High School Research Projects, 2019 to 2020, Istanbul Fuat Sezgin Science and Art Center (BİLSEM).
 
-TÜBİTAK 2204 High School Research Projects: 1st place in Chemistry, Istanbul-Asia region (March 2020). Encouragement Award in Chemistry, 51st national final (July 2020).
+TÜBİTAK 2204 High School Research Projects, Chemistry (2020): 1st place in the Istanbul-Asia region, then 4th place nationally and the Special Jury Award at the national final.
 
 Melamine and PVA sponges treated with octadecylamine and activated carbon to make them superhydrophobic and oil-attracting. Microplastics stick to oil, so the sponge can collect them from water. A controlled experiment found that melamine with octadecylamine absorbed microplastics best.
 

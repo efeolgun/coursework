@@ -9,8 +9,8 @@ that says what the project is and what each file is.
 
 | Folder | When | Course | Project |
 |---|---|---|---|
-| [`2026-spring-CS-S8-dirgnn-cio`](2026-spring-CS-S8-dirgnn-cio) | Spring 2026 | S8 Project | Directed GNNs for Cell Individual Offset tuning |
-| [`2026-spring-CS-ST7-llm-for-telecoms`](2026-spring-CS-ST7-llm-for-telecoms) | Spring 2026 | ST7 Smart Cities project | LLMs for Telecoms: forecasting antenna traffic |
+| [`2026-spring-CS-S8-dirgnn-cio`](2026-spring-CS-S8-dirgnn-cio) | Spring 2026 | S8 research project, CentraleSupélec | Directed GNNs for Cell Individual Offset tuning |
+| [`2026-spring-CS-ST7-llm-for-telecoms`](2026-spring-CS-ST7-llm-for-telecoms) | Spring 2026 | ST7 Smart Cities team project, CentraleSupélec | LLMs for Telecoms: forecasting antenna traffic |
 | [`2026-spring-CS-room-acoustics`](2026-spring-CS-room-acoustics) | Spring 2026 | Audio Signal Processing | Measuring the acoustics of a reverberant room |
 | [`2025-fall-EE475-film-grain`](2025-fall-EE475-film-grain) | Fall 2025 | EE 475 Introduction to Image Processing | Film grain across eras: spectral analysis and restoration |
 | [`2025-fall-EE473-pitch-detection-autotune`](2025-fall-EE473-pitch-detection-autotune) | Fall 2025 | EE 473 Introduction to Digital Signal Processing | Music pitch detection and auto-tuning |
@@ -20,7 +20,7 @@ that says what the project is and what each file is.
 | [`2024-fall-EE371-am-modulation`](2024-fall-EE371-am-modulation) | Fall 2024 | EE 371 Communication Engineering | AM modulation and demodulation in Python |
 | [`internships/2024-summer-arvis-deepfake-microexpression`](internships/2024-summer-arvis-deepfake-microexpression) | Jul 2024 to Aug 2024 | Internship, ArVis Technology | Micro-expression analysis for deepfake detection |
 | [`2024-spring-EE244-vhdl-labs`](2024-spring-EE244-vhdl-labs) | Spring 2024 | EE 244 Digital System Design | VHDL labs on a Spartan-6 FPGA, up to a VGA driver |
-| [`2023-fall-EE243-gray-to-bcd`](2023-fall-EE243-gray-to-bcd) | Fall 2023 | EE 243 Digital Systems | Gray code to BCD on three 7-segment displays |
+| [`2023-fall-EE243-gray-to-bcd`](2023-fall-EE243-gray-to-bcd) | Fall 2023 | EE 243 Digital Systems | Gray code to BCD on two 7-segment displays |
 | [`2023-spring-EE101-pcb-project`](2023-spring-EE101-pcb-project) | Spring 2023 | EE 101 Orientation to EE | First PCB: design, etching and soldering |
 | [`2020-highschool-tubitak-superhydrophobic-sponge`](2020-highschool-tubitak-superhydrophobic-sponge) | 2019 to 2020 | High school research project | Superhydrophobic sponge for removing microplastics from water |
 

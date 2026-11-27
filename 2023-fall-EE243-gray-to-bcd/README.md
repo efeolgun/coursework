@@ -1,4 +1,4 @@
-# Gray code to BCD on three 7-segment displays
+# Gray code to BCD on two 7-segment displays
 
 EE 243 Digital Systems, Fall 2023, Boğaziçi University.
 
