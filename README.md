@@ -21,6 +21,7 @@ that says what the project is and what each file is.
 | [`2025-spring-EE304-space-string`](2025-spring-EE304-space-string) | Spring 2025 | EE 304 Energy Conversion | The Space String: electromagnetic sound generation in space |
 | [`2024-fall-EE371-am-modulation`](2024-fall-EE371-am-modulation) | Fall 2024 | EE 371 Communication Engineering | AM modulation and demodulation in Python |
 | [`internships/2024-summer-arvis-deepfake-microexpression`](internships/2024-summer-arvis-deepfake-microexpression) | Jul 2024 to Aug 2024 | Internship, ArVis Technology | Micro-expression analysis for deepfake detection |
+| [`2024-spring-EE244-traffic-light-controller`](2024-spring-EE244-traffic-light-controller) | Spring 2024 | EE 244 Digital System Design (final project) | Traffic light controller with a VGA animation on an FPGA |
 | [`2024-spring-EE244-vhdl-labs`](2024-spring-EE244-vhdl-labs) | Spring 2024 | EE 244 Digital System Design | VHDL labs on a Spartan-6 FPGA, up to a VGA driver |
 | [`2023-fall-EE243-gray-to-bcd`](2023-fall-EE243-gray-to-bcd) | Fall 2023 | EE 243 Digital Systems | Gray code to BCD on two 7-segment displays |
 | [`2023-spring-EE101-pcb-project`](2023-spring-EE101-pcb-project) | Spring 2023 | EE 101 Orientation to EE | First PCB: design, etching and soldering |

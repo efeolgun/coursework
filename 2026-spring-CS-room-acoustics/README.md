@@ -2,19 +2,19 @@
 
 Audio Signal Processing, Spring 2026, CentraleSupélec.
 
-Room impulse responses measured with a loudspeaker and a microphone in a corridor and a staircase, estimated by frequency-domain deconvolution. RT60, EDT, C50, C80 and the direct-to-reverberant ratio come from Schroeder integration. A synthetic impulse response with a known RT60 validates the estimator.
+A team of three (Harshit, Efe, Nevanth) measured room impulse responses in a corridor and a staircase. The excitation was white noise, and the response was estimated by cross-correlation. RT60 and EDT come from Schroeder integration, and C50, C80 and the direct-to-reverberant ratio (DRR) are energy ratios.
 
-Team of three.
+My part was the synthetic check (`sim.py`): for a synthetic response with a known RT60 of 0.80 s, the estimator returns RT60 0.80 s and EDT 0.80 s.
+
+Limitation: the recordings were dominated by background noise (correlation 0.028 and 0.006, about 6 dB of decay), so the measured RT60 and EDT do not describe the rooms. `exp_diagnostic.png` shows this.
 
 | File | What it is |
 |---|---|
-| [`__pycache__/`](__pycache__) |  |
 | [`exp_diagnostic.png`](exp_diagnostic.png) | Result figure |
 | [`exp_fig.py`](exp_fig.py) | Python source |
 | [`requirements.txt`](requirements.txt) | Python packages |
 | [`sim.py`](sim.py) | Python source |
 | [`sim_validation.png`](sim_validation.png) | Result figure |
-| [`slides.pdf`](slides.pdf) | Presentation slides |
 
 ## Run
 
